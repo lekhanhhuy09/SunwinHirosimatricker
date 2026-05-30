@@ -1,0 +1,21 @@
+{
+  "name": "ultra-dice-prediction-api",
+  "version": "1.0.0",
+  "description": "API he thong du doan Ultra Dice",
+  "main": "Sunn.js",
+  "scripts": {
+    "start": "node Sunn.js"
+  },
+  "keywords": [
+    "express",
+    "prediction",
+    "api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.8",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
